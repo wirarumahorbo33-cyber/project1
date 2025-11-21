@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RUMBOY Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+
+  <style>
+    /* Warna custom sesuai permintaan */
+    .bg-purple-main {
+      background-color: #6A00FF;
+    }
+
+    .bg-purple-dark {
+      background-color: #3C0099;
+    }
+
+    .bg-blue-bright {
+      background-color: #0066FF;
+    }
+
+    .btn-tab-active {
+      background-color: white;
+      color: #6A00FF;
+      font-weight: 700;
+    }
+
+    .btn-tab-inactive {
+      background-color: #6A00FF;
+      color: white;
+      font-weight: 600;
+    }
+
+    .btn-rounded {
+      border-radius: 9999px;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+      padding-top: 0.25rem;
+      padding-bottom: 0.25rem;
+      transition: background-color 0.3s;
+    }
+
+    .btn-rounded:hover {
+      background-color: #3C0099;
+    }
+
+    /* Custom scrollbar for textarea for better UX */
+    textarea::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    textarea::-webkit-scrollbar-track {
+      background: #3C0099;
+    }
+
+    textarea::-webkit-scrollbar-thumb {
+      background-color: #6A00FF;
+      border-radius: 10px;
+      border: 2px solid #3C0099;
+    }
+  </style>
+</head>
+
+<body class="bg-white font-sans text-black">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-bright px-10 py-3 flex justify-between items-center">
+    <div class="text-white font-bold text-xl flex items-center gap-2">
+      <img src="ASSETS/logo.png" alt="" class="h-10" />
+    </div>
+
+    <div class="space-x-8 text-white font-semibold text-sm flex items-center">
+      <a href="home.html" class="hover:underline">Home</a>
+      <a href="projects.html" class="hover:underline">Projects</a>
+      <a href="certificates.html" class="hover:underline">Certificates</a>
+      <a href="sharing.html" class="hover:underline">Sharing</a>
+
+      <!-- 🔥 BUTTON ADMIN -->
+      <a href="adminpanellogin.html"
+        class="bg-white text-blue-600 font-bold px-4 py-1 rounded-full hover:bg-gray-200 transition">
+        Admin
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-purple-main relative px-10 py-20 flex items-center justify-between max-w-7xl mx-auto">
+    <div class="max-w-xl text-white">
+      <h1 class="text-5xl font-extrabold tracking-wide mb-3">HALO REKK</h1>
+      <p class="text-base leading-relaxed max-w-md mb-6">
+        Selamat Datang di website portofolio rumboy <span class="text-purple-400"></span>.
+        Terima kasih telah mengunjungi website ini. Website ini hadir untuk memberikan informasi yang mudah, aman, dan terpercaya demi mendukung kebutuhan studi.
+      </p>
+      <button onclick="location.href='#contact'"
+        class="bg-purple-800 hover:bg-purple-700 text-white px-6 py-3 rounded font-semibold transition w-max">Contact Me!</button>
+    </div>
+    <div class="w-40 h-40 sm:w-52 sm:h-52">
+      <img src="ASSETS/one piece.png" alt="Simmy Mascot" class="w-full h-full object-contain" />
+    </div>
+  </section>
+
+  <!-- About Me -->
+<section>
+  <div class="text-center mt-10">
+    <p class="uppercase text-purple-main italic font-semibold text-sm mb-2">Want To Know More?</p>
+    <h2 class="text-4xl font-extrabold tracking-wide">ABOUT ME</h2>
+  </div>
+
+  <div class="max-w-6xl mx-auto bg-purple-main rounded-3xl mt-12 flex px-10 py-12 items-center space-x-12">
+    <img src="ASSETS/profil.jpeg" alt="Wira Profile" class="rounded-full object-cover h-48 w-48 border-4 border-black" />
+
+    <div class="text-white max-w-3xl">
+
+      <h3 class="font-extrabold text-3xl tracking-tight mb-4">
+        HELLO, I'M WIRA <br>
+        <span class="text-white-400 font-semibold text-lg">SIM PRACTICE</span>
+      </h3>
+
+      <p class="text-sm leading-relaxed mb-8 max-w-lg">
+        Saya adalah seorang mahasiswa di UPN VETERAN Jawa Timur, program studi Teknik Industri.
+        Saya berasal dari Sumatera Utara, tepatnya di Kota Tarutung.
+        Jurusan Teknik Industri menarik bagi saya karena mempelajari banyak disiplin ilmu.
+        Meskipun banyak tantangan yang dihadapi, tapi Saya percaya itu nanti akan memberikan hasil yang baik seperti pepatah mengatakan beberapa bunga terlihat lebih indah karena tumbuh di antara tebing curam.
+      </p>
+
+      <div class="space-x-6">
+        
+        <!-- BUTTON CV (Sekarang berfungsi) -->
+        <a href="home.html" target="_blank">
+          <button class="px-6 py-2 rounded bg-purple-800 text-white font-bold hover:bg-purple-700 transition">
+            CV
+          </button>
+        </a>
+
+        <!-- BUTTON PROJECT (Sekarang berfungsi) -->
+        <a href="projects.html">
+          <button class="px-6 py-2 rounded bg-purple-800 text-white font-bold hover:bg-purple-700 transition">
+            Project
+          </button>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Portfolio Showcase -->
+  <section class="bg-blue-bright mt-16 py-14 px-10">
+    <div class="max-w-6xl mx-auto text-black text-center">
+      <h2 class="font-extrabold text-3xl mb-1 uppercase tracking-widest">PORTFOLIO SHOWCASE</h2>
+      <p class="mb-10 text-sm">Explore projects, certificates, and activities</p>
+
+      <!-- Navigation Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+
+        <!-- Projects Card -->
+        <a href="projects.html" class="bg-purple-main rounded-2xl p-8 shadow-lg hover:scale-105 transition-all transform group">
+          <div class="text-6xl mb-4">📁</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Projects</h3>
+          <p class="text-white text-sm mb-4">Lihat semua projects dan karya desain saya</p>
+          <button class="px-6 py-2 bg-purple-dark text-white rounded-lg font-semibold group-hover:bg-gray-700 transition">View All →</button>
+        </a>
+
+        <!-- Certificates Card -->
+        <a href="certificates.html" class="bg-purple-main rounded-2xl p-8 shadow-lg hover:scale-105 transition-all transform group">
+          <div class="text-6xl mb-4">🏆</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Certificates</h3>
+          <p class="text-white text-sm mb-4">Lihat semua sertifikat dan penghargaan saya</p>
+          <button class="px-6 py-2 bg-purple-dark text-white rounded-lg font-semibold group-hover:bg-gray-700 transition">View All →</button>
+        </a>
+
+        <!-- Sharing Card -->
+        <a href="sharing.html" class="bg-purple-main rounded-2xl p-8 shadow-lg hover:scale-105 transition-all transform group">
+          <div class="text-6xl mb-4">📚</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Sharing Content</h3>
+          <p class="text-white text-sm mb-4">Lihat semua konten sharing dan artikel saya</p>
+          <button class="px-6 py-2 bg-purple-dark text-white rounded-lg font-semibold group-hover:bg-gray-700 transition">View All →</button>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact and Comments Section -->
+  <section id="contact" class="max-w-7xl mx-auto mt-14 px-10 grid grid-cols-1 md:grid-cols-2 gap-14">
+
+    <!-- Need a Discuss -->
+    <div class="bg-purple-main rounded-xl p-8 shadow-lg text-white">
+      <h3 class="font-extrabold mb-6 text-xl uppercase tracking-wider">Need a Discuss?</h3>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" required
+          class="w-full p-3 rounded-md bg-purple-dark text-white placeholder-purple-300 focus:outline-none" />
+        <input type="email" placeholder="Your Email" required
+          class="w-full p-3 rounded-md bg-purple-dark text-white placeholder-purple-300 focus:outline-none" />
+        <textarea placeholder="Your Message" rows="4" required
+          class="w-full p-3 rounded-md resize-none bg-purple-dark text-white placeholder-purple-300 focus:outline-none"></textarea>
+        <button type="submit"
+          class="w-full py-3 bg-purple-800 text-white rounded font-bold hover:bg-purple-700 transition">Send Message</button>
+      </form>
+
+      <!-- Social Media Buttons -->
+      <div class="mt-8 grid grid-cols-2 gap-3">
+        <a href="https://www.instagram.com/wiraandikah?igsh=MWE2cDd2M212dWoybg%3D%3D&utm_source=qr" target="_blank" rel="noopener"
+          class="flex items-center justify-center gap-2 bg-black text-white rounded py-2 px-4 font-semibold hover:bg-gray-800 transition">
+          <img src="ASSETS/ig.jpg" alt="Instagram" class="w-5 h-5" /> @wiraandikah_
+        </a>
+        <a href="https://youtube.com/@wirandika9814?si=oFlZg10meNd0_VJ0" target="_blank" rel="noopener"
+          class="flex items-center justify-center gap-2 bg-black text-white rounded py-2 px-4 font-semibold hover:bg-gray-800 transition">
+          <img src="ASSETS/yt.png" alt="YouTube" class="w-5 h-5" /> @wira rumahorbo
+        </a>
+        <a href="https://www.linkedin.com/in/wira-rumahorbo-4594b1290?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener"
+          class="flex items-center justify-center gap-2 bg-black text-white rounded py-2 px-4 font-semibold hover:bg-gray-800 transition">
+          <img src="ASSETS/Linkedlin.png" alt="GitHub" class="w-5 h-5" /> @Linkedlin
+        </a>
+        <a href="https://www.tiktok.com/@warawirio?_r=1&_t=ZS-91YXXr9kvvF" target="_blank" rel="noopener"
+          class="flex items-center justify-center gap-2 bg-black text-white rounded py-2 px-4 font-semibold hover:bg-gray-800 transition">
+          <img src="ASSETS/tiktok.png" alt="TikTok" class="w-5 h-5" /> @wira
+        </a>
+      </div>
+    </div>
+
+    <!-- Comments -->
+    <div class="bg-purple-main rounded-xl p-8 shadow-lg text-white">
+      <h3 class="font-extrabold mb-6 text-xl uppercase tracking-wider">Comments</h3>
+      <form class="space-y-4">
+        <input type="text" placeholder="Name" required
+          class="w-full p-3 rounded-md bg-purple-dark text-white placeholder-purple-300 focus:outline-none" />
+        <textarea placeholder="Write your message here..." rows="8" required
+          class="w-full p-3 rounded-md resize-none bg-purple-dark text-white placeholder-purple-300 focus:outline-none"></textarea>
+        <button type="submit"
+          class="w-full py-3 bg-purple-800 text-white rounded font-bold hover:bg-purple-700 transition">Send Comment</button>
+      </form>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-main mt-14 py-6">
+    <div class="max-w-7xl mx-auto px-10 flex justify-between items-center text-white text-sm font-bold">
+      <div class="flex items-center space-x-2">
+        <img src="ASSETS/logo.png" alt="RUMBOY" class="h-10" />
+      </div>
+      <div class="space-x-6">
+        <a href="home.html" class="hover:underline">Home</a>
+        <a href="projects.html" class="hover:underline">Projects</a>
+        <a href="certificates.html" class="hover:underline">Certificates</a>
+        <a href="sharing.html" class="hover:underline">Sharing</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
